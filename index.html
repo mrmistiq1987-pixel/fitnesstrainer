@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marcel Fitness Trainer</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body { margin:0; font-family: 'Montserrat', sans-serif; color:#fff; }
+  header { background:#A7FF00; padding:20px; text-align:center; color:#000; position:sticky; top:0; z-index:1000; }
+  header h1 { margin:0; font-size:2.5em; }
+  nav a { margin: 0 15px; text-decoration:none; color:#000; font-weight:700; transition:0.3s; }
+  nav a:hover { color:#333; }
+  .logo-placeholder { width:120px; height:120px; margin:0 auto 10px auto; background:#A7FF00; display:flex; align-items:center; justify-content:center; font-weight:bold; color:#000; border-radius:50%; font-size:1em; }
+
+  section { min-height:80vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding:50px 20px; background-size:cover; background-position:center; }
+  #acasa { background:url('https://images.unsplash.com/photo-1599058917216-83e68f05252c?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover; color:#fff; }
+  #despre { background:url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover; }
+  #servicii { background:#000; color:#A7FF00; padding:60px 20px; }
+  #servicii ul { display:flex; flex-wrap:wrap; justify-content:center; padding:0; list-style:none; }
+  #servicii li { margin:20px; font-size:1.2em; display:flex; flex-direction:column; align-items:center; width:200px; }
+  #servicii li img { width:60px; height:60px; margin-bottom:10px; }
+
+  #testimoniale { background:rgba(0,0,0,0.85); color:#fff; padding:60px 20px; }
+  #contact { background:#222; padding:60px 20px; }
+
+  .btn { background:#A7FF00; color:#000; border:none; padding:15px 30px; font-size:1em; cursor:pointer; margin-top:20px; transition:0.3s; font-weight:700; }
+  .btn:hover { background:#fff; color:#000; transform:scale(1.05); }
+
+  footer { text-align:center; padding:20px; background:#000; color:#fff; }
+  input, textarea { width:80%; padding:10px; margin:5px 0; border:none; border-radius:5px; }
+  input:focus, textarea:focus { outline:none; }
+  form button { width:80%; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-placeholder">Motivație, Adrenalină Curaj și Disciplină</div>
+  <h1>Marcel Fitness Trainer</h1>
+  <nav>
+    <a href="#acasa">Acasă</a>
+    <a href="#despre">Despre</a>
+    <a href="#servicii">Servicii</a>
+    <a href="#testimoniale">Testimoniale</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="acasa">
+  <h2>Bine ai venit la Marcel Fitness!</h2>
+  <p>Transformă-ți corpul și energia cu programele mele personalizate.</p>
+  <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contactează-mă</button>
+</section>
+
+<section id="despre">
+  <h2>Despre mine</h2>
+  <p>Sunt Marcel, antrenor personal cu experiență, dedicat să te ajut să-ți atingi obiectivele fizice și să-ți transformi stilul de viață.</p>
+</section>
+
+<section id="servicii">
+  <h2>Serviciile mele</h2>
+  <ul>
+    <li>
+      <img src="https://img.icons8.com/ios-filled/100/00ff00/dumbbell.png" alt="Antrenamente personalizate">
+      Antrenamente personalizate
+    </li>
+    <li>
+      <img src="https://img.icons8.com/ios-filled/100/00ff00/meal.png" alt="Planuri nutriție">
+      Planuri nutriție și dietă
+    </li>
+    <li>
+      <img src="https://img.icons8.com/ios-filled/100/00ff00/laptop.png" alt="Programe online">
+      Programe online
+    </li>
+  </ul>
+</section>
+
+<section id="testimoniale">
+  <h2>Testimoniale</h2>
+  <p>"Mulțumesc lui Marcel! Am slăbit 10 kg în 3 luni și am câștigat masă musculară." – Ana P.</p>
+  <p>"Antrenamentele lui Marcel sunt motivante și eficiente. Profesionalism total!" – Mihai L.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Telefon: <a href="tel:079722905" style="color:#A7FF00;">079722905</a></p>
+  <p>Email: <a href="mailto:mrmistiq1987@gmail.com" style="color:#A7FF00;">mrmistiq1987@gmail.com</a></p>
+  <form action="#" method="post">
+    <input type="text" name="nume" placeholder="Numele tău" required><br>
+    <input type="email" name="email" placeholder="Email" required><br>
+    <textarea name="mesaj" placeholder="Mesajul tău" required rows="4"></textarea><br>
+    <button type="submit" class="btn">Trimite mesaj</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Marcel Fitness Trainer</p>
+</footer>
+
+</body>
+</html>
